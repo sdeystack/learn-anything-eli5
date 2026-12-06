@@ -31,13 +31,27 @@ One topic at a time. No dumping ten topics at once.
 
 ## Try it
 
-Open this folder in Claude Code (or any agent that reads `AGENTS.md`) and run:
+**30-second start, any AI chat:** paste the contents of `skills/learn-anything/SKILL.md` into your chat, then ask:
+
+```
+teach me percentage increase
+```
+
+**With Claude Code:** open this folder and run:
 
 ```
 /teach percentage increase
 ```
 
-You will get a metaphor, a concept, a step, and one check question. Answer it. That is the whole method.
+Either way you get a metaphor, a concept, a step, and one check question. Answer it in your own words. That is the whole method.
+
+**Write your own lesson:** copy `templates/lesson-template.md`, fill the five sections, then run:
+
+```
+python3 tools/check_lesson.py your-lesson.md
+```
+
+No installs needed. Python standard library only.
 
 ## My first real lesson
 
