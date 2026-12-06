@@ -21,7 +21,7 @@ Do one small thing.
 Why does this work?
 
 ## Source
-A textbook.
+Verify in a textbook chapter on topics.
 """
 
 
@@ -30,7 +30,7 @@ class TestCheckLesson(unittest.TestCase):
         self.assertEqual(check_text(GOOD), [])
 
     def test_missing_section_fails(self):
-        bad = GOOD.replace("## Source\nA textbook.\n", "")
+        bad = GOOD.replace("## Source\nVerify in a textbook chapter on topics.\n", "")
         self.assertTrue(any("missing ## Source" in p for p in check_text(bad)))
 
     def test_out_of_order_fails(self):
@@ -58,7 +58,7 @@ class TestCheckLesson(unittest.TestCase):
 
     def test_question_in_source_only_fails(self):
         bad = GOOD.replace("Why does this work?", "Tell me about it.").replace(
-            "A textbook.", "A textbook. Really?"
+            "Verify in a textbook chapter on topics.", "Verify in a textbook chapter on topics. Really?"
         )
         self.assertTrue(any("question" in p for p in check_text(bad)))
 
@@ -79,6 +79,22 @@ class TestCheckLesson(unittest.TestCase):
     def test_lowercase_heading_fails(self):
         bad = GOOD.replace("## Metaphor", "## metaphor")
         self.assertTrue(any("missing ## Metaphor" in p for p in check_text(bad)))
+
+    def test_two_check_questions_fails(self):
+        bad = GOOD.replace("Why does this work?", "Why does this work? And when?")
+        self.assertTrue(any("exactly one question" in p for p in check_text(bad)))
+
+    def test_do_you_understand_fails(self):
+        bad = GOOD.replace("Why does this work?", "Do you understand?")
+        self.assertTrue(any("do you understand" in p for p in check_text(bad)))
+
+    def test_overlong_step_fails(self):
+        bad = GOOD.replace("Do one small thing.", " ".join(["word"] * 81))
+        self.assertTrue(any("too long" in p for p in check_text(bad)))
+
+    def test_source_without_verify_fails(self):
+        bad = GOOD.replace("Verify in a textbook chapter on topics.", "Trust me.")
+        self.assertTrue(any("where to verify" in p for p in check_text(bad)))
 
     def test_missing_file_reports_cleanly(self):
         from check_lesson import check

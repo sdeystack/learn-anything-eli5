@@ -12,3 +12,5 @@ jobs:
         run: python3 -m unittest discover -s tests -v
       - name: Lesson check
         run: python3 tools/check_lesson.py examples/*.md lessons/*.md
+      - name: Phone pack in sync with skill
+        run: python3 tools/build_phone_pack.py --check

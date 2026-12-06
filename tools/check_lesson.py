@@ -3,7 +3,10 @@
 
 Every lesson must have, in this order, with real content in each:
 Metaphor, Concept, Step, Check, Source.
-The Check section must contain a question (a '?' character).
+The Check section must contain exactly one question (one '?' character)
+and must not ask "do you understand".
+Step and Concept sections have word limits so one topic stays one topic.
+The Source section must say where to verify.
 
 Usage: python3 tools/check_lesson.py examples/*.md lessons/*.md
 Exit codes: 0 = all pass, 1 = a lesson failed, 2 = usage error.
@@ -39,14 +42,24 @@ def check_text(text: str) -> list[str]:
         return problems
 
     # Every section must have real content before the next heading.
+    word_limits = {"## Concept": 90, "## Step": 80, "## Check": 40}
     for i, heading in enumerate(REQUIRED):
         start = positions[heading] + len(heading)
         end = positions[REQUIRED[i + 1]] if i + 1 < len(REQUIRED) else len(text)
         body = text[start:end].strip()
         if not body:
             problems.append(f"empty {heading} section")
-        if heading == "## Check" and "?" not in body:
-            problems.append("Check section must contain a question (?)")
+            continue
+        limit = word_limits.get(heading)
+        if limit is not None and len(body.split()) > limit:
+            problems.append(f"{heading} section too long ({len(body.split())} words, max {limit}) — one topic only")
+        if heading == "## Check":
+            if body.count("?") != 1:
+                problems.append("Check section must contain exactly one question (one ?)")
+            if "do you understand" in body.lower():
+                problems.append('Check must not ask "do you understand" — ask for the idea in their own words')
+        if heading == "## Source" and "verify" not in body.lower() and "http" not in body.lower():
+            problems.append("Source section must say where to verify (name a specific place)")
 
     return problems
 
