@@ -12,6 +12,8 @@ Percentage increase = change ÷ old value.
 
 Old is always the base. The old value is the "100%" you started from. Everything is measured against that.
 
+Hindi gloss: प्रतिशत वृद्धि हमेशा पुरानी कीमत से तुलना करती है।
+
 ## Step
 Old = 50. New = 75.
 Change = 75 − 50 = 25.

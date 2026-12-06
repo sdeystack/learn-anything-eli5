@@ -10,6 +10,7 @@ Percentage points = simple subtraction of two percentages.
 Percent change = change compared to where you started.
 
 Bengali gloss: শতাংশ পয়েন্ট মানে দুই শতাংশের সরাসরি বিয়োগফল।
+Hindi gloss: प्रतिशत अंक का मतलब है दो प्रतिशतों का सीधा अंतर।
 
 ## Step
 An interest rate goes from 10% to 12%.

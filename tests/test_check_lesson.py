@@ -49,6 +49,43 @@ class TestCheckLesson(unittest.TestCase):
         bad = GOOD + "\n## Check\nAgain?\n"
         self.assertTrue(any("duplicate" in p for p in check_text(bad)))
 
+    def test_empty_file_fails(self):
+        self.assertTrue(check_text(""))
+
+    def test_whitespace_only_section_fails(self):
+        bad = GOOD.replace("A kitchen.\n", "   \n")
+        self.assertTrue(any("empty ## Metaphor" in p for p in check_text(bad)))
+
+    def test_question_in_source_only_fails(self):
+        bad = GOOD.replace("Why does this work?", "Tell me about it.").replace(
+            "A textbook.", "A textbook. Really?"
+        )
+        self.assertTrue(any("question" in p for p in check_text(bad)))
+
+    def test_unicode_bengali_hindi_passes(self):
+        good = GOOD.replace(
+            "The real idea.",
+            "The real idea.\n\nBengali gloss: গড় গতি মানে মোট দূরত্ব ভাগ মোট সময়।\nHindi gloss: औसत गति का मतलब है कुल दूरी भाग कुल समय।",
+        )
+        self.assertEqual(check_text(good), [])
+
+    def test_crlf_line_endings_pass(self):
+        self.assertEqual(check_text(GOOD.replace("\n", "\r\n")), [])
+
+    def test_extra_intro_before_first_heading_passes(self):
+        good = "# Title\n\nSome intro text.\n\n" + GOOD.split("\n", 2)[-1]
+        self.assertEqual(check_text(good), [])
+
+    def test_lowercase_heading_fails(self):
+        bad = GOOD.replace("## Metaphor", "## metaphor")
+        self.assertTrue(any("missing ## Metaphor" in p for p in check_text(bad)))
+
+    def test_missing_file_reports_cleanly(self):
+        from check_lesson import check
+
+        problems = check(Path("/nonexistent/lesson.md"))
+        self.assertTrue(any("cannot read" in p for p in problems))
+
 
 if __name__ == "__main__":
     unittest.main()

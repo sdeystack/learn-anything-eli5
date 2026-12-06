@@ -9,6 +9,7 @@ Two messengers leave at the same time. One runs almost instantly. The other walk
 Light and sound from lightning start at the same moment, but light travels far faster than sound. So the flash reaches your eyes long before the sound reaches your ears. The gap between them tells you roughly how far away the storm is.
 
 Bengali gloss: আলো শব্দের চেয়ে অনেক দ্রুত যায়, তাই বাজ আগে দেখা যায়।
+Hindi gloss: रोशनी आवाज़ से बहुत तेज़ जाती है, इसलिए बिजली पहले दिखती है।
 
 ## Step
 Light travels about 300,000 km per second. Sound travels about 0.34 km per second.

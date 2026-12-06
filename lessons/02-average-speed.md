@@ -9,6 +9,7 @@ You ride to a friend's house fast, and ride back slow because you are tired. You
 Average speed = total distance ÷ total time. It is not (speed 1 + speed 2) ÷ 2, unless both trips took the same time.
 
 Bengali gloss: গড় গতি মানে মোট দূরত্ব ভাগ মোট সময়।
+Hindi gloss: औसत गति का मतलब है कुल दूरी भाग कुल समय।
 
 ## Step
 Distance one way: 120 km.

@@ -62,7 +62,7 @@ No installs needed. Python standard library only.
 | [Percentage points vs percent](lessons/03-percentage-points-vs-percent.md) | Maths / finance | 5 min | Beginner |
 | [Why we see lightning before we hear thunder](lessons/04-lightning-before-thunder.md) | Science | 5 min | Beginner |
 
-Lessons 02–04 use publicly available textbook cases. New lessons include an optional one-line Bengali gloss after the concept.
+Lessons 02–04 use publicly available textbook cases. Lessons include optional one-line Bengali and Hindi glosses after the concept.
 
 ## Examples (short versions)
 
@@ -72,7 +72,7 @@ Lessons 02–04 use publicly available textbook cases. New lessons include an op
 
 ## Evals
 
-Want to test whether a tutor actually checks instead of dumping? See [evals/](evals/README.md) — 10 questions, a simple rubric, 10 minutes, no software.
+Want to test whether a tutor actually checks instead of dumping? See [evals/](evals/README.md) — 10 questions, a simple rubric, 10 minutes, no software. First run: [7/7 pass, 2026-12-06](evals/results-2026-12-06.md).
 
 ## License
 
