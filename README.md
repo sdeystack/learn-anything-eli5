@@ -31,6 +31,8 @@ One topic at a time. No dumping ten topics at once.
 
 ## Try it
 
+**On your phone?** No install needed — see [Test this on your phone](docs/test-on-your-phone.md) (5 minutes, any AI chat app).
+
 **30-second start, any AI chat:** paste the contents of `skills/learn-anything/SKILL.md` into your chat, then ask:
 
 ```
