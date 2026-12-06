@@ -1,5 +1,9 @@
 # Learn Anything ELI5
 
+[![CI](https://github.com/sdeystack/learn-anything-eli5/actions/workflows/ci.yml/badge.svg)](https://github.com/sdeystack/learn-anything-eli5/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Release](https://img.shields.io/github/v/release/sdeystack/learn-anything-eli5)](https://github.com/sdeystack/learn-anything-eli5/releases)
+
 **Testing on a phone? Start here: [Test this on your phone](docs/test-on-your-phone.md)** — 5 minutes, no install, any AI chat app.
 
 I learn hard things slowly. Long explanations lose me.
