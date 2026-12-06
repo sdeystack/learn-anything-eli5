@@ -14,6 +14,14 @@ teach me one topic at a time. first give a simple daily life metaphor, then the 
 3. Answer the check question in your own words. That is the test.
 4. Tell the person who sent you this: where did it confuse you? One line is enough.
 
+## Then what? (what happens after you paste the prompt)
+
+1. The AI teaches **one topic only** — average speed — in five parts: metaphor, concept, one step, one check question, source. Then it **stops and waits**.
+2. **You answer the check question** in your own words. No need to be perfect. Say it how you understood it.
+3. If you are **right**: the AI confirms it. You can ask for the next topic, or stop. Test done.
+4. If you are **wrong or shaky**: the AI should explain again with a *different* metaphor and a smaller step. It should **not** move to a new topic, and not just repeat the same words louder.
+5. **Send feedback** to the person who asked you to test: a screenshot, or one line — "the metaphor confused me" / "it asked 3 questions, not 1" / "it moved on even though I was wrong". That one line is the whole point of the test.
+
 ## Option 2 — Full skill (more faithful)
 
 1. Open the repo on GitHub in your phone browser.
