@@ -1,0 +1,54 @@
+# Learn Anything ELI5
+
+I learn hard things slowly. Long explanations lose me.
+
+What works for me is simple: a small metaphor first, then one step, then a check question. If I cannot answer the check in my own words, we do not move on.
+
+This repo turns that into a repeatable way to learn with an AI agent. It helped me pass a certification and build real projects. I am sharing it so it can help someone else too.
+
+## How it works
+
+1. **Metaphor** — a picture from daily life. No jargon yet.
+2. **Concept** — the real idea, in plain words.
+3. **Step** — one small thing to do or notice.
+4. **Check** — one question. Answer in your own words.
+5. **Source** — where the fact came from, so you can verify it.
+
+One topic at a time. No dumping ten topics at once.
+
+## Commands
+
+- `/teach <topic>` — teach me one topic, metaphor first
+- `/simplify` — paste dense text, get a plain version of one topic at a time
+- `/quiz` — questions only on what we just learned
+- `/plan` — a study plan that fits the hours I actually have
+
+## Honest limits
+
+- This does not do your graded work for you. It teaches, then checks.
+- If a fact is uncertain, it says so. It does not invent.
+- Simple words, yes. Simplified ideas, no. The real idea stays.
+
+## Try it
+
+Open this folder in Claude Code (or any agent that reads `AGENTS.md`) and run:
+
+```
+/teach percentage increase
+```
+
+You will get a metaphor, a concept, a step, and one check question. Answer it. That is the whole method.
+
+## My first real lesson
+
+- [Percentages — my first real lesson](lessons/01-percentages-my-first-lesson.md) — I got this wrong in a test, then fixed it the same day
+
+## Examples
+
+- [Percentage increase](examples/01-percent-increase.md) — the short version
+- [Averages](examples/02-averages.md)
+- [How RAG works — the librarian](examples/03-rag-librarian.md)
+
+## License
+
+MIT. Use it, fork it, make it yours.
