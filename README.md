@@ -1,5 +1,7 @@
 # Learn Anything ELI5
 
+**Testing on a phone? Start here: [Test this on your phone](docs/test-on-your-phone.md)** — 5 minutes, no install, any AI chat app.
+
 I learn hard things slowly. Long explanations lose me.
 
 What works for me is simple: a small metaphor first, then one step, then a check question. If I cannot answer the check in my own words, we do not move on.
