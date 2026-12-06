@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.3.0 — 2026-12-06
+- Three new lessons from publicly available textbook cases: average speed, percentage points vs percent, lightning before thunder.
+- Optional Bengali gloss: one plain Bengali line after the concept, in the skill and in new lessons.
+- Lesson index in README with topic, time, and level.
+- Eval set added: 10 check questions with a manual rubric (`evals/`).
+
 ## 0.2.0 — 2026-12-06
 - Stronger lesson checker: section order, non-empty sections, check must be a question, clean errors.
 - Unit tests for the checker, run in CI.

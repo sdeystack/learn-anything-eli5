@@ -53,15 +53,26 @@ python3 tools/check_lesson.py your-lesson.md
 
 No installs needed. Python standard library only.
 
-## My first real lesson
+## Lessons
 
-- [Percentages — my first real lesson](lessons/01-percentages-my-first-lesson.md) — I got this wrong in a test, then fixed it the same day
+| Lesson | Topic | Time | Level |
+|---|---|---|---|
+| [Percentages — my first real lesson](lessons/01-percentages-my-first-lesson.md) | Maths | 5 min | Beginner |
+| [Average speed — why 60 and 40 do not make 50](lessons/02-average-speed.md) | Maths | 5 min | Beginner |
+| [Percentage points vs percent](lessons/03-percentage-points-vs-percent.md) | Maths / finance | 5 min | Beginner |
+| [Why we see lightning before we hear thunder](lessons/04-lightning-before-thunder.md) | Science | 5 min | Beginner |
 
-## Examples
+Lessons 02–04 use publicly available textbook cases. New lessons include an optional one-line Bengali gloss after the concept.
 
-- [Percentage increase](examples/01-percent-increase.md) — the short version
+## Examples (short versions)
+
+- [Percentage increase](examples/01-percent-increase.md)
 - [Averages](examples/02-averages.md)
 - [How RAG works — the librarian](examples/03-rag-librarian.md)
+
+## Evals
+
+Want to test whether a tutor actually checks instead of dumping? See [evals/](evals/README.md) — 10 questions, a simple rubric, 10 minutes, no software.
 
 ## License
 

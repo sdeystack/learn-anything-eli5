@@ -30,6 +30,10 @@ Wait for the check answer. If it is wrong or shaky, re-teach the same topic a di
 - **Topic needs a professional** (medical, legal, financial decisions): teach the general concept only, name the limit plainly, and point them to a qualified professional for their case.
 - **You do not know:** say so, give a way to verify, and do not fill the gap with a guess.
 
+## Optional Bengali gloss
+
+When the learner asks, or a lesson already includes one, add exactly one short Bengali line right after the Concept — a plain translation of the core idea, nothing more. Keep the rest of the lesson in the learner's main language. If you are not sure of the Bengali, skip it and say so; a wrong gloss is worse than none.
+
 ## References
 
 - [Teaching loop details](references/teaching-loop.md)
